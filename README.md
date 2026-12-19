@@ -3,7 +3,7 @@
 A decision app that recommends the right free AI tool based on your goal —
 instead of defaulting to whatever AI tool you already have open.
 
-🔗 Live app: *(add your Streamlit Cloud link here after deploying)*
+🔗 Live app: https://ai-tool-picker-58sx7hppwxguylwljwuad3.streamlit.app/
 
 ## Why this project
 
@@ -18,9 +18,9 @@ habit.
 
 1. Pick the goal that matches what you're trying to do.
 2. The app recommends one of six tools, explains why it fits, and explains
-   why the other tools wouldn't fit as well.
+why the other tools wouldn't fit as well.
 3. A "Browse all tools" tab lets you compare all six side by side if your
-   situation doesn't fit neatly into one category.
+situation doesn't fit neatly into one category.
 
 ## Run locally
 
@@ -39,14 +39,15 @@ streamlit run app.py
 ## Project structure
 
 ```
-ai_tool_picker/
+ai\_tool\_picker/
 ├── app.py           # Streamlit app (UI + logic)
-├── tools_data.py     # Tool database and decision options
+├── tools\_data.py     # Tool database and decision options
 ├── requirements.txt
 └── README.md
 ```
 
 ## Credits
 
-Tool comparisons adapted from the "AI Foundations & Prompt Engineering
+Tool comparisons adapted from the "AI Foundations \& Prompt Engineering
 Mastery" training material by Disha Kharbanda (Be10x).
+
